@@ -64,25 +64,25 @@ export const projects: Project[] = [
     outcomes: 'Membantu digitalisasi operasional bank sampah dan meningkatkan transparansi transaksi.'
   },
   {
-    id: 'portofolio-website',
-    title: 'Portofolio Website',
-    image: '/porto.png',
-    description: 'Website portofolio pribadi.',
-    longDescription: 'Website portofolio yang menampilkan proyek-proyek yang telah dikerjakan dan keterampilan yang dimiliki.',
-    techStack: ['Next.js', 'TypeScript', 'Tailwind CSS'],
-    demoUrl: '#',
-    githubUrl: '#',
-    features: [
-      '',
-      '',
-      '',
-      '',
-      '',
-      ''
-    ],
-    challenges: 'Integrasi hardware dengan software dan memastikan koneksi Wi-Fi yang stabil.',
-    outcomes: 'Meningkatkan keamanan dan memberikan kontrol akses yang lebih baik dengan tracking lengkap.'
-  }
+  id: 'Website-pendaftaran-osis',
+  title: 'Projek Kelompok Website Pendaftaran OSIS SMKN 8 Malang',
+  image: '/web.jpeg',
+  description: 'Website pendaftaran anggota OSIS SMKN 8 Malang berbasis web.',
+  longDescription: 'Platform pendaftaran OSIS SMKN 8 Malang yang memudahkan siswa mendaftar secara online, dilengkapi informasi organisasi, pengurus, program kerja, dan status pendaftaran secara real-time.',
+  techStack: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Firebase'],
+  demoUrl: '#',
+  githubUrl: '#',
+  features: [
+    'Formulir pendaftaran anggota OSIS online',
+    'Halaman informasi visi, misi, dan program kerja',
+    'Halaman profil pengurus OSIS',
+    'Pengecekan status pendaftaran secara real-time',
+    'Halaman syarat dan ketentuan pendaftaran',
+    'FAQ seputar OSIS SMKN 8 Malang'
+  ],
+  challenges: 'Membangun sistem pendaftaran yang mudah digunakan oleh seluruh siswa dengan berbagai tingkat kemampuan teknologi.',
+  outcomes: 'Mempermudah proses pendaftaran OSIS dan meningkatkan minat siswa untuk bergabung melalui tampilan yang modern dan informatif.'
+}
 ];
 
 export const achievements: Achievement[] = [
