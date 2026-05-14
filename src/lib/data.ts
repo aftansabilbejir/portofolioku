@@ -9,7 +9,7 @@ export const profile: Profile = {
     'SMK Student'
   ],
   bio: 'Backend Developer dengan passion membangun sistem yang efisien, aman, dan terstruktur untuk mendukung aplikasi modern.',
-  image: '/4.jpeg',
+  image: '/profile2.png',
   stats: {
     projects: '7+',
     experience: '2+ Years'
